@@ -3,15 +3,16 @@ import { useTranslation } from 'react-i18next'
 import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { HelpBundleProtocolDoc } from '@/components/HelpBundleProtocolDoc'
 import { getBundleProtocolNavItems, getMarkdownH1Title } from '@/lib/bundleProtocolMarkdown'
-import { isHelpDocKey, type HelpDocBundle } from '@/constants/helpDocs'
-import { mergeHelpDocBundle } from '@/data/codelumeHelpContent'
+import { isHelpDocKey, type HelpDocKey } from '@/constants/helpDocs'
 import bundleProtocolMarkdown from '../../docs/codelume-bundle-protocol.md?raw'
 import codelumeMarkdown from '../../docs/codelume.md?raw'
 import codelumeStudioMarkdown from '../../docs/codelume-studio.md?raw'
 
-const BUNDLE_PROTOCOL_DOC_KEY = 'wallpaperProtocol' as const
-const CODELUME_DOC_KEY = 'app' as const
-const STUDIO_DOC_KEY = 'studio' as const
+const documents = {
+  app: codelumeMarkdown,
+  studio: codelumeStudioMarkdown,
+  wallpaperProtocol: bundleProtocolMarkdown,
+} satisfies Record<HelpDocKey, string>
 
 export function HelpDocPage() {
   const { docKey = '' } = useParams<{ docKey: string }>()
@@ -21,29 +22,12 @@ export function HelpDocPage() {
     return <Navigate to="/help" replace />
   }
 
-  const docI18n = t(`help:docs.${docKey}`, { returnObjects: true }) as HelpDocBundle
-  const doc = mergeHelpDocBundle(docKey, docI18n)
-  const sections = Array.isArray(doc?.sections) ? doc.sections : []
-
-  const isBundleProtocol = docKey === BUNDLE_PROTOCOL_DOC_KEY
-  const isCodelumeDoc = docKey === CODELUME_DOC_KEY
-  const isStudioDoc = docKey === STUDIO_DOC_KEY
-  const protocolNav = isBundleProtocol ? getBundleProtocolNavItems(bundleProtocolMarkdown) : []
-  const codelumeNav = isCodelumeDoc ? getBundleProtocolNavItems(codelumeMarkdown) : []
-  const codelumeStudioNav = isStudioDoc ? getBundleProtocolNavItems(codelumeStudioMarkdown) : []
-  const navItems = isBundleProtocol
-    ? protocolNav
-    : isCodelumeDoc
-      ? codelumeNav
-      : isStudioDoc
-        ? codelumeStudioNav
-      : sections.map((s) => ({ id: s.id, title: s.title }))
-
-  const localeBanner =
-    isBundleProtocol && !i18n.language.startsWith('zh') ? t('help:protocolLocaleNote') : null
-  const codelumeTitle = isCodelumeDoc ? getMarkdownH1Title(codelumeMarkdown) : null
-  const codelumeStudioTitle = isStudioDoc ? getMarkdownH1Title(codelumeStudioMarkdown) : null
-  const pageTitle = codelumeTitle || codelumeStudioTitle || doc.pageTitle
+  const markdown = documents[docKey]
+  const isProtocol = docKey === 'wallpaperProtocol'
+  const navItems = getBundleProtocolNavItems(markdown)
+  const localeBanner = isProtocol && !i18n.language.startsWith('zh') ? t('help:protocolLocaleNote') : null
+  const markdownTitle = isProtocol ? null : getMarkdownH1Title(markdown)
+  const pageTitle = markdownTitle || t(`help:docs.${docKey}.pageTitle`)
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -90,26 +74,9 @@ export function HelpDocPage() {
             </nav>
           </aside>
 
-          <article className={isStudioDoc ? 'min-w-0 flex-1' : 'min-w-0 flex-1 max-w-4xl'}>
+          <article className={docKey === 'studio' ? 'min-w-0 flex-1' : 'min-w-0 flex-1 max-w-4xl'}>
             <h1 className="text-3xl sm:text-4xl font-black mb-10">{pageTitle}</h1>
-            {isBundleProtocol ? (
-              <HelpBundleProtocolDoc markdown={bundleProtocolMarkdown} localeBanner={localeBanner} />
-            ) : isCodelumeDoc ? (
-              <HelpBundleProtocolDoc markdown={codelumeMarkdown} />
-            ) : isStudioDoc ? (
-              <HelpBundleProtocolDoc markdown={codelumeStudioMarkdown} />
-            ) : (
-              <div className="space-y-14">
-                {sections.map((section) => (
-                  <section key={section.id} id={section.id} className="scroll-mt-28">
-                    <h2 className="text-xl font-black text-foreground border-b border-border/60 pb-2 mb-4">
-                      {section.title}
-                    </h2>
-                    <p className="text-muted-foreground leading-relaxed">{section.content}</p>
-                  </section>
-                ))}
-              </div>
-            )}
+            <HelpBundleProtocolDoc markdown={markdown} localeBanner={localeBanner} />
           </article>
         </div>
       </div>

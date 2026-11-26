@@ -1,5 +1,5 @@
 import rawMarkdown from '../../docs/codelume-help-content.md?raw'
-import { HELP_DOC_KEYS, type HelpDocBundle, type HelpDocKey } from '@/constants/helpDocs'
+import { HELP_DOC_KEYS, type HelpDocKey } from '@/constants/helpDocs'
 
 export type CodelumeHelpContentHelpCategory = {
   title: string
@@ -67,10 +67,4 @@ export function getHelpCategoryCard(key: HelpDocKey, fallbackTitle: string, fall
     title: c?.title?.trim() || fallbackTitle,
     description: c?.description?.trim() || fallbackDescription,
   }
-}
-
-/** 帮助中心卡片之外的正文统一走各自文档或 i18n。 */
-export function mergeHelpDocBundle(key: HelpDocKey, i18nDoc: HelpDocBundle): HelpDocBundle {
-  void key
-  return i18nDoc
 }

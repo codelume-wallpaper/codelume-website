@@ -3,15 +3,10 @@
     "siteTitle": "Codelume — App de fondos de pantalla para Mac",
     "language": "Idioma",
     "followSystem": "Seguir el sistema",
-    "refundPolicy": "Política de reembolsos",
-    "close": "Cerrar"
+    "refundPolicy": "Política de reembolsos"
   },
   "navigation": {
     "brand": "Codelume",
-    "work": "Codelume",
-    "about": "Fondos y colaboración",
-    "workshop": "Codelume Studio",
-    "help": "Ayuda",
     "appPreview": "Vista previa",
     "plans": "Planes y precios"
   },
@@ -114,36 +109,6 @@
         "checkoutNote": "El precio final depende de tu región de facturación."
       },
       "support": "Los ingresos de Pro cubren principalmente el mantenimiento de los servidores y nos ayudan a seguir desarrollando Codelume."
-    }
-  },
-  "workshop": {
-    "badge": "Codelume Studio",
-    "teaser": {
-      "title": "Codelume Studio",
-      "cta": "Descargar Codelume Studio",
-      "details": {
-        "visual": {
-          "label": "Edición visual",
-          "value": "Edita escenas, ajusta propiedades y usa la vista previa en directo"
-        },
-        "nodes": {
-          "label": "Nodos",
-          "value": "Imágenes, formas, vídeos, texto y audio"
-        },
-        "animation": {
-          "label": "Animación",
-          "value": "Movimiento, escala, fundidos y secuencias"
-        },
-        "particles": {
-          "label": "Partículas",
-          "value": "Partículas estáticas y dinámicas con parámetros ajustables"
-        },
-        "shader": {
-          "label": "Sombreadores",
-          "value": "Control preciso mediante código"
-        }
-      },
-      "versionNote": "Las funciones pueden variar según la versión."
     }
   },
   "footer": {

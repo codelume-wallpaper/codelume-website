@@ -3,15 +3,10 @@
     "siteTitle": "Codelume — App de papéis de parede para Mac",
     "language": "Idioma",
     "followSystem": "Seguir o sistema",
-    "refundPolicy": "Política de reembolso",
-    "close": "Fechar"
+    "refundPolicy": "Política de reembolso"
   },
   "navigation": {
     "brand": "Codelume",
-    "work": "Codelume",
-    "about": "Papéis de parede e colaboração",
-    "workshop": "Codelume Studio",
-    "help": "Ajuda",
     "appPreview": "Prévia do app",
     "plans": "Planos e preços"
   },
@@ -114,36 +109,6 @@
         "checkoutNote": "O preço final depende da sua região de cobrança."
       },
       "support": "A receita do Pro cobre principalmente a manutenção dos servidores e nos ajuda a continuar desenvolvendo o Codelume."
-    }
-  },
-  "workshop": {
-    "badge": "Codelume Studio",
-    "teaser": {
-      "title": "Codelume Studio",
-      "cta": "Baixar Codelume Studio",
-      "details": {
-        "visual": {
-          "label": "Edição visual",
-          "value": "Edite cenas, ajuste propriedades e veja o resultado ao vivo"
-        },
-        "nodes": {
-          "label": "Nós",
-          "value": "Imagens, formas, vídeos, texto e áudio"
-        },
-        "animation": {
-          "label": "Animação",
-          "value": "Movimento, escala, transições e sequências de quadros"
-        },
-        "particles": {
-          "label": "Partículas",
-          "value": "Partículas estáticas e dinâmicas com parâmetros ajustáveis"
-        },
-        "shader": {
-          "label": "Shaders",
-          "value": "Controle preciso por código"
-        }
-      },
-      "versionNote": "Os recursos podem variar conforme a versão."
     }
   },
   "footer": {

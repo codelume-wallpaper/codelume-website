@@ -21,48 +21,13 @@
   },
   "docs": {
     "app": {
-      "pageTitle": "码镜",
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "content": "码镜 is a macOS dynamic wallpaper app supporting Scene2D and video bundles. This is sample copy—full guides will be added here."
-        },
-        {
-          "id": "install",
-          "title": "Install & updates",
-          "content": "Get the latest DMG and release notes from the download page on the Codelume website."
-        },
-        {
-          "id": "hub",
-          "title": "Wallpaper Hub",
-          "content": "Browse curated and community picks in Wallpaper Hub; import and management steps will follow. (Placeholder)"
-        }
-      ]
+      "pageTitle": "码镜"
     },
     "studio": {
-      "pageTitle": "码镜工坊",
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "content": "码镜工坊 edits scenes, previews, and exports .bundle wallpaper packs. Sample text—detailed tutorials coming later."
-        },
-        {
-          "id": "export",
-          "title": "Export bundles",
-          "content": "Use export to produce a .bundle for 码镜 with metadata for sharing. (Placeholder)"
-        },
-        {
-          "id": "with-app",
-          "title": "Use with 码镜",
-          "content": "Import bundles into the 码镜 app; contact support by email if you hit compatibility issues. (Placeholder)"
-        }
-      ]
+      "pageTitle": "码镜工坊"
     },
     "wallpaperProtocol": {
-      "pageTitle": "Wallpaper Protocol",
-      "sections": []
+      "pageTitle": "Wallpaper Protocol"
     }
   }
 }

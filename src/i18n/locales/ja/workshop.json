@@ -1,32 +1,4 @@
 {
-  "badge": "Codelume Studio",
-  "teaser": {
-    "title": "Codelume Studio",
-    "cta": "Codelume Studio をダウンロード",
-    "details": {
-      "visual": {
-        "label": "ビジュアル編集",
-        "value": "シーン編集/属性変更/リアルタイムプレビュー"
-      },
-      "nodes": {
-        "label": "ノード",
-        "value": "スプライトノード/図形ノード/動画ノード/テキストノード/音声ノード"
-      },
-      "animation": {
-        "label": "アニメーション",
-        "value": "移動/拡大縮小/フェードイン・アウト/連番フレーム"
-      },
-      "particles": {
-        "label": "パーティクル",
-        "value": "静的パーティクル/動的パーティクル/パラメータ調整"
-      },
-      "shader": {
-        "label": "シェーダー",
-        "value": "コードレベルの精密制御"
-      }
-    },
-    "versionNote": "バージョンによって差異がある場合があります"
-  },
   "header": {
     "title": "Codelume Studio",
     "subtitle": "マーケットプレイス & エディターのプレビュー · 码镜工坊",

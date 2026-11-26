@@ -3,15 +3,10 @@
     "siteTitle": "Codelume — Wallpaper-App für Mac",
     "language": "Sprache",
     "followSystem": "Systemsprache verwenden",
-    "refundPolicy": "Rückerstattungsrichtlinie",
-    "close": "Schließen"
+    "refundPolicy": "Rückerstattungsrichtlinie"
   },
   "navigation": {
     "brand": "Codelume",
-    "work": "Codelume",
-    "about": "Wallpaper & Zusammenarbeit",
-    "workshop": "Codelume Studio",
-    "help": "Hilfe",
     "appPreview": "App-Vorschau",
     "plans": "Versionen und Preise"
   },
@@ -114,36 +109,6 @@
         "checkoutNote": "Der endgültige Preis richtet sich nach deiner Rechnungsadresse."
       },
       "support": "Die Einnahmen aus Pro finanzieren vor allem den Serverbetrieb und unterstützen die Weiterentwicklung von Codelume."
-    }
-  },
-  "workshop": {
-    "badge": "Codelume Studio",
-    "teaser": {
-      "title": "Codelume Studio",
-      "cta": "Codelume Studio laden",
-      "details": {
-        "visual": {
-          "label": "Visuelle Bearbeitung",
-          "value": "Szenen bearbeiten, Eigenschaften ändern und Vorschau anzeigen"
-        },
-        "nodes": {
-          "label": "Knoten",
-          "value": "Bilder, Formen, Videos, Texte und Audio"
-        },
-        "animation": {
-          "label": "Animation",
-          "value": "Bewegung, Skalierung, Überblendung und Bildfolgen"
-        },
-        "particles": {
-          "label": "Partikel",
-          "value": "Statische und dynamische Partikel, einstellbare Parameter"
-        },
-        "shader": {
-          "label": "Shader",
-          "value": "Präzise Steuerung per Code"
-        }
-      },
-      "versionNote": "Der Funktionsumfang kann je nach Version variieren."
     }
   },
   "footer": {
