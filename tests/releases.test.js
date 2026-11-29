@@ -51,7 +51,7 @@ test('handles empty catalogs, HEAD, unsupported methods, and static routes', asy
   assert.equal(head.status, 200)
   assert.equal(await head.text(), '')
   assert.equal((await worker.fetch(new Request(request(), { method: 'POST' }), {})).status, 405)
-  const response = await worker.fetch(new Request('https://codelume.cn/download'), { ASSETS: { fetch: () => new Response('page') } })
+  const response = await worker.fetch(new Request('https://codelume.app/download'), { ASSETS: { fetch: () => new Response('page') } })
   assert.equal(await response.text(), 'page')
 })
 
@@ -64,4 +64,26 @@ test('returns a retryable response without exposing storage errors', async () =>
     assert.equal(response.headers.get('cache-control'), 'no-store')
     assert.doesNotMatch(await response.text(), /private details/)
   } finally { console.error = original }
+})
+
+test('redirects public pages to the primary domain with their full path and query', async () => {
+  for (const host of ['codelume.cn', 'www.codelume.app']) {
+    for (const path of ['/', '/download?lang=zh', '/help/wallpaperProtocol?tab=a%20b', '/workshop/']) {
+      for (const method of ['GET', 'HEAD']) {
+        const response = await worker.fetch(new Request('https://' + host + path, { method }), {})
+        assert.equal(response.status, 301)
+        assert.equal(response.headers.get('location'), 'https://codelume.app' + path)
+      }
+    }
+  }
+})
+
+test('keeps checkout, legal documents, assets and non-navigation requests on their origin', async () => {
+  const env = { ASSETS: { fetch: (req) => new Response(req.url) } }
+  for (const path of ['/checkout?_ptxn=test', '/legal/terms/2026.11.28.1', '/assets/app.js', '/helpdesk']) {
+    const req = new Request('https://codelume.cn' + path)
+    assert.equal(await (await worker.fetch(req, env)).text(), req.url)
+  }
+  const post = new Request('https://codelume.cn/download', { method: 'POST' })
+  assert.equal(await (await worker.fetch(post, env)).text(), post.url)
 })

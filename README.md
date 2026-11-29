@@ -2,7 +2,7 @@
 
 码镜是 macOS 动态壁纸应用。本仓库包含产品网站、Mac 安装包下载页、帮助中心，以及由应用内购买流程打开的 Paddle 结账页。网站使用 React、TypeScript 和 Vite，部署在 Cloudflare Pages。
 
-[访问官网](https://codelume.cn/) · [下载 Mac 版](https://codelume.cn/download) · [帮助中心](https://codelume.cn/help)
+[访问官网](https://codelume.app/) · [下载 Mac 版](https://codelume.app/download) · [帮助中心](https://codelume.app/help)
 
 ## 本地开发
 
