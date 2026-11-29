@@ -1,4 +1,5 @@
 import test from 'node:test'
+import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import worker from '../public/_worker.js'
 
@@ -86,4 +87,17 @@ test('keeps checkout, legal documents, assets and non-navigation requests on the
   }
   const post = new Request('https://codelume.cn/download', { method: 'POST' })
   assert.equal(await (await worker.fetch(post, env)).text(), post.url)
+})
+
+test('Pages invokes the Worker for public navigation and the release catalog', () => {
+  const routes = JSON.parse(readFileSync(new URL('../public/_routes.json', import.meta.url), 'utf8'))
+  const matches = (rule, path) => rule.endsWith('*') ? path.startsWith(rule.slice(0, -1)) : path === rule
+  const invokesWorker = (path) => routes.include.some(rule => matches(rule, path)) &&
+    !routes.exclude.some(rule => matches(rule, path))
+  for (const path of ['/', '/api/releases', '/download', '/download/', '/help', '/help/wallpaperProtocol', '/workshop', '/workshop/']) {
+    assert.equal(invokesWorker(path), true, path)
+  }
+  for (const path of ['/checkout', '/legal/terms', '/assets/site.js']) {
+    assert.equal(invokesWorker(path), false, path)
+  }
 })
