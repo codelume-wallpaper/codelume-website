@@ -84,11 +84,7 @@ export function Footer() {
           </div>
         </div>
 
-        {/* 底部栏：标语 + 版权 */}
-        <div className="mt-7 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-foreground/15 pt-4 text-xs leading-relaxed text-foreground/75 sm:mt-9">
-          <p>{t('tagline')}</p>
-          <p>{t('copyright')}</p>
-        </div>
+        <p className="mt-7 text-xs leading-relaxed text-foreground/75 sm:mt-9">{t('tagline')}</p>
       </div>
     </footer>
   )

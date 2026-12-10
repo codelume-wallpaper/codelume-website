@@ -21,48 +21,13 @@
   },
   "docs": {
     "app": {
-      "pageTitle": "码镜",
-      "sections": [
-        {
-          "id": "overview",
-          "title": "产品概述",
-          "content": "码镜是面向 macOS 的动态壁纸客户端，支持 Scene2D 与视频等格式。以下为示例说明，正式文档将在此补充。"
-        },
-        {
-          "id": "install",
-          "title": "安装与更新",
-          "content": "在官网下载页获取最新 DMG 安装包和更新说明。"
-        },
-        {
-          "id": "hub",
-          "title": "壁纸中心",
-          "content": "在壁纸中心浏览官方精选与收录作品；导入、切换与管理的步骤说明将后续完善。（示例占位）"
-        }
-      ]
+      "pageTitle": "码镜"
     },
     "studio": {
-      "pageTitle": "码镜工坊",
-      "sections": [
-        {
-          "id": "overview",
-          "title": "概述",
-          "content": "码镜工坊用于编辑场景、预览与导出 .bundle 壁纸包。以下为示例段落，详细教程将陆续添加。"
-        },
-        {
-          "id": "export",
-          "title": "导出壁纸包",
-          "content": "完成编辑后，通过导出功能生成 .bundle，便于在码镜中加载与分享元数据。（示例占位）"
-        },
-        {
-          "id": "with-app",
-          "title": "与码镜配合",
-          "content": "将导出的包导入码镜客户端即可使用；若遇兼容问题，可邮件联系支持。（示例占位）"
-        }
-      ]
+      "pageTitle": "码镜工坊"
     },
     "wallpaperProtocol": {
-      "pageTitle": "壁纸包协议",
-      "sections": []
+      "pageTitle": "壁纸包协议"
     }
   }
 }

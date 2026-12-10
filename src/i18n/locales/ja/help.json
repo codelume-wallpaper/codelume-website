@@ -21,48 +21,13 @@
   },
   "docs": {
     "app": {
-      "pageTitle": "码镜",
-      "sections": [
-        {
-          "id": "overview",
-          "title": "概要",
-          "content": "码镜は macOS 向けの動的壁紙アプリで、Scene2D や動画バンドルに対応します。サンプル文です。正式なガイドは後日ここに追加します。"
-        },
-        {
-          "id": "install",
-          "title": "導入と更新",
-          "content": "公式サイトのダウンロードページで、最新版のDMGとリリースノートを確認できます。"
-        },
-        {
-          "id": "hub",
-          "title": "Wallpaper Hub",
-          "content": "公式厳選や掲載作品を閲覧します。インポートや切り替え手順は後ほど整備します。（プレースホルダー）"
-        }
-      ]
+      "pageTitle": "码镜"
     },
     "studio": {
-      "pageTitle": "码镜工坊",
-      "sections": [
-        {
-          "id": "overview",
-          "title": "概要",
-          "content": "シーン編集、プレビュー、.bundle の書き出しに使います。サンプル文です。詳しいチュートリアルは順次追加します。"
-        },
-        {
-          "id": "export",
-          "title": "バンドルの書き出し",
-          "content": "編集後に書き出しで .bundle を生成し、码镜で読み込みます。（プレースホルダー）"
-        },
-        {
-          "id": "with-app",
-          "title": "码镜との併用",
-          "content": "書き出したパッケージをアプリに取り込んで利用します。不具合はメールでご連絡ください。（プレースホルダー）"
-        }
-      ]
+      "pageTitle": "码镜工坊"
     },
     "wallpaperProtocol": {
-      "pageTitle": "壁紙パック仕様",
-      "sections": []
+      "pageTitle": "壁紙パック仕様"
     }
   }
 }

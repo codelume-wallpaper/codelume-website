@@ -3,15 +3,11 @@
     "siteTitle": "Codelume — Application de fonds d’écran pour Mac",
     "language": "Langue",
     "followSystem": "Suivre le système",
-    "refundPolicy": "Politique de remboursement",
-    "close": "Fermer"
+    "refundPolicy": "Politique de remboursement"
   },
   "navigation": {
     "brand": "Codelume",
-    "work": "Codelume",
-    "about": "Fonds d’écran et collaboration",
-    "workshop": "Codelume Studio",
-    "help": "Aide",
+    "menu": "Menu de navigation",
     "appPreview": "Aperçu de l’application",
     "plans": "Offres et tarifs"
   },
@@ -21,12 +17,20 @@
     "cta": {
       "download": "Télécharger Codelume pour Mac"
     },
-    "editionNote": "La lecture locale est gratuite. Téléchargez gratuitement les fonds d’écran vidéo du jour. Pro permet de télécharger les autres fonds du catalogue.",
     "video": {
       "unsupported": "Votre navigateur ne prend pas en charge la vidéo.",
       "select": "Afficher le fond d’écran {{number}}"
     },
-    "wallpaperSubmissionNote": "Les fonds d’écran sélectionnés parmi les contributions de la communauté peuvent être mis à l’honneur sur notre page d’accueil."
+    "macPreview": {
+      "label": "Aperçu du fond d’écran du bureau",
+      "unlock": "Cliquer pour déverrouiller l’écran",
+      "unlockHint": "Pour verrouiller, cliquez sur la pomme en haut à gauche de l’aperçu.",
+      "lock": "Verrouiller l’écran",
+      "desktop": "Bureau",
+      "catWallpaper": "Chat noir",
+      "menuTitles": ["Fichier", "Édition", "Présentation", "Fenêtre", "Aide"],
+      "dock": "Dock"
+    }
   },
   "portfolio": {
     "systemWallpapers": {
@@ -80,22 +84,6 @@
         ]
       }
     },
-    "community": {
-      "title": "Projets et code source",
-      "projects": "Projets Codelume",
-      "closedSource": "Source non publiée",
-      "openSourceDescription": "Le code source du site de Codelume est disponible sur GitHub. Vous pouvez y consulter le code, signaler un problème ou proposer des améliorations.",
-      "sourceStatus": "Statut du code",
-      "sourceAddress": "Dépôt du code",
-      "sourceUnavailable": "Pas encore publié",
-      "descriptions": {
-        "Codelume": "L’application de fonds d’écran Codelume pour macOS.",
-        "codelume-backend": "Les services de compte, de bibliothèque et de fichiers de Codelume.",
-        "codelume-skills": "Des compétences pour les agents de développement sur les projets Codelume.",
-        "codelume-website": "Le site officiel de Codelume."
-      },
-      "openSource": "Open source"
-    },
     "pricing": {
       "title": "Tarifs",
       "standard": {
@@ -107,39 +95,8 @@
         "title": "Pro",
         "billing": "Achat unique",
         "description": "Téléchargez tous les fonds d’écran du serveur.",
-        "checkoutNote": "Le prix final dépend de votre adresse de facturation."
-      },
-      "support": "Les achats de Pro financent principalement l’entretien des serveurs et nous aident à poursuivre le développement de Codelume."
-    }
-  },
-  "workshop": {
-    "badge": "Codelume Studio",
-    "teaser": {
-      "title": "Codelume Studio",
-      "cta": "Télécharger Codelume Studio",
-      "details": {
-        "visual": {
-          "label": "Édition visuelle",
-          "value": "Édition de scènes, réglages et aperçu en direct"
-        },
-        "nodes": {
-          "label": "Nœuds",
-          "value": "Images, formes, vidéos, textes et audio"
-        },
-        "animation": {
-          "label": "Animation",
-          "value": "Déplacement, échelle, fondus et séquences"
-        },
-        "particles": {
-          "label": "Particules",
-          "value": "Particules statiques et dynamiques, réglages"
-        },
-        "shader": {
-          "label": "Shaders",
-          "value": "Contrôle précis par le code"
-        }
-      },
-      "versionNote": "Les fonctionnalités peuvent varier selon la version."
+        "checkoutNote": "Vous pouvez acheter Pro directement dans l’application Codelume. Le prix final dépend de votre adresse de facturation."
+      }
     }
   },
   "footer": {

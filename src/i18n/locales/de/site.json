@@ -3,15 +3,11 @@
     "siteTitle": "Codelume — Wallpaper-App für Mac",
     "language": "Sprache",
     "followSystem": "Systemsprache verwenden",
-    "refundPolicy": "Rückerstattungsrichtlinie",
-    "close": "Schließen"
+    "refundPolicy": "Rückerstattungsrichtlinie"
   },
   "navigation": {
     "brand": "Codelume",
-    "work": "Codelume",
-    "about": "Wallpaper & Zusammenarbeit",
-    "workshop": "Codelume Studio",
-    "help": "Hilfe",
+    "menu": "Navigationsmenü",
     "appPreview": "App-Vorschau",
     "plans": "Versionen und Preise"
   },
@@ -21,12 +17,20 @@
     "cta": {
       "download": "Codelume für Mac laden"
     },
-    "editionNote": "Die lokale Wiedergabe ist kostenlos. Die tägliche Auswahl an Videohintergründen kannst du gratis herunterladen. Für andere Downloads aus dem Katalog brauchst du Pro.",
     "video": {
       "unsupported": "Dein Browser unterstützt keine Videos.",
       "select": "Wallpaper {{number}} anzeigen"
     },
-    "wallpaperSubmissionNote": "Ausgewählte Wallpaper aus der Community können auf unserer Startseite gezeigt werden."
+    "macPreview": {
+      "label": "Vorschau des Schreibtischhintergrunds",
+      "unlock": "Zum Entsperren des Bildschirms klicken",
+      "unlockHint": "Zum Sperren oben links in der Vorschau auf das Apple-Logo klicken.",
+      "lock": "Bildschirm sperren",
+      "desktop": "Schreibtisch",
+      "catWallpaper": "Schwarze Katze",
+      "menuTitles": ["Ablage", "Bearbeiten", "Darstellung", "Fenster", "Hilfe"],
+      "dock": "Dock"
+    }
   },
   "portfolio": {
     "systemWallpapers": {
@@ -80,22 +84,6 @@
         ]
       }
     },
-    "community": {
-      "title": "Projekte und Quellcode",
-      "projects": "Codelume-Projekte",
-      "closedSource": "Quellcode unveröffentlicht",
-      "openSourceDescription": "Der Quellcode der Codelume-Website ist auf GitHub verfügbar. Dort kannst du den Code einsehen, Probleme melden und Verbesserungen vorschlagen.",
-      "sourceStatus": "Quellcode-Status",
-      "sourceAddress": "Quellcode-Repository",
-      "sourceUnavailable": "Noch nicht veröffentlicht",
-      "descriptions": {
-        "Codelume": "Die Codelume-Wallpaper-App für macOS.",
-        "codelume-backend": "Konto-, Wallpaper-Bibliotheks- und Dateidienste für Codelume.",
-        "codelume-skills": "Skills für Coding-Agenten in Codelume-Projekten.",
-        "codelume-website": "Die offizielle Codelume-Website."
-      },
-      "openSource": "Quelloffen"
-    },
     "pricing": {
       "title": "Preise",
       "standard": {
@@ -107,39 +95,8 @@
         "title": "Pro",
         "billing": "Einmalkauf",
         "description": "Lade jedes Hintergrundbild vom Server herunter.",
-        "checkoutNote": "Der endgültige Preis richtet sich nach deiner Rechnungsadresse."
-      },
-      "support": "Die Einnahmen aus Pro finanzieren vor allem den Serverbetrieb und unterstützen die Weiterentwicklung von Codelume."
-    }
-  },
-  "workshop": {
-    "badge": "Codelume Studio",
-    "teaser": {
-      "title": "Codelume Studio",
-      "cta": "Codelume Studio laden",
-      "details": {
-        "visual": {
-          "label": "Visuelle Bearbeitung",
-          "value": "Szenen bearbeiten, Eigenschaften ändern und Vorschau anzeigen"
-        },
-        "nodes": {
-          "label": "Knoten",
-          "value": "Bilder, Formen, Videos, Texte und Audio"
-        },
-        "animation": {
-          "label": "Animation",
-          "value": "Bewegung, Skalierung, Überblendung und Bildfolgen"
-        },
-        "particles": {
-          "label": "Partikel",
-          "value": "Statische und dynamische Partikel, einstellbare Parameter"
-        },
-        "shader": {
-          "label": "Shader",
-          "value": "Präzise Steuerung per Code"
-        }
-      },
-      "versionNote": "Der Funktionsumfang kann je nach Version variieren."
+        "checkoutNote": "Du kannst Pro direkt in der Codelume-App kaufen. Der endgültige Preis richtet sich nach deiner Rechnungsadresse."
+      }
     }
   },
   "footer": {

@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { HomePage } from './pages/HomePage'
+import { PricingPage } from './pages/PricingPage'
 import { DownloadPage } from './pages/DownloadPage'
 import { WorkshopPage } from './pages/WorkshopPage'
 import { HelpPage } from './pages/HelpPage'
@@ -12,6 +13,7 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/pricing" element={<PricingPage />} />
         <Route path="/download" element={<DownloadPage />} />
         <Route path="/checkout" element={<CheckoutPage />} />
         <Route path="/workshop" element={<WorkshopPage />} />

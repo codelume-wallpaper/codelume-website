@@ -62,11 +62,6 @@ export function SystemWallpapers() {
                 <div className="min-w-0 px-5 py-4 sm:px-6">
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
                     <h3 className="text-xl font-semibold tracking-tight">{title}</h3>
-                    {(id === 'scene' || id === 'web' || id === 'depth') && (
-                      <span className="rounded-full bg-accent-purple px-2.5 py-1 text-xs font-semibold text-white">
-                        Pro
-                      </span>
-                    )}
                     <span className="ml-auto text-right text-sm font-medium text-[color:var(--brand-gradient-end)]">
                       {t(id === 'depth' ? 'systemWallpapers.depth.status' : `systemWallpapers.${id}.performance`)}
                     </span>

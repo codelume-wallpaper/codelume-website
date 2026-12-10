@@ -3,15 +3,11 @@
     "siteTitle": "Codelume — App de papéis de parede para Mac",
     "language": "Idioma",
     "followSystem": "Seguir o sistema",
-    "refundPolicy": "Política de reembolso",
-    "close": "Fechar"
+    "refundPolicy": "Política de reembolso"
   },
   "navigation": {
     "brand": "Codelume",
-    "work": "Codelume",
-    "about": "Papéis de parede e colaboração",
-    "workshop": "Codelume Studio",
-    "help": "Ajuda",
+    "menu": "Menu de navegação",
     "appPreview": "Prévia do app",
     "plans": "Planos e preços"
   },
@@ -21,12 +17,20 @@
     "cta": {
       "download": "Baixar Codelume para Mac"
     },
-    "editionNote": "A reprodução local é gratuita. Baixe grátis a seleção diária de papéis de parede em vídeo. Para baixar os demais papéis de parede do catálogo, é preciso ter o Pro.",
     "video": {
       "unsupported": "Seu navegador não oferece suporte a vídeos.",
       "select": "Mostrar o papel de parede {{number}}"
     },
-    "wallpaperSubmissionNote": "Papéis de parede selecionados da comunidade podem aparecer na página inicial do site."
+    "macPreview": {
+      "label": "Prévia do papel de parede da mesa",
+      "unlock": "Clique para desbloquear a tela",
+      "unlockHint": "Para bloquear, clique no logo da Apple no canto superior esquerdo da prévia.",
+      "lock": "Bloquear tela",
+      "desktop": "Mesa",
+      "catWallpaper": "Gato preto",
+      "menuTitles": ["Arquivo", "Editar", "Visualizar", "Janela", "Ajuda"],
+      "dock": "Dock"
+    }
   },
   "portfolio": {
     "systemWallpapers": {
@@ -80,22 +84,6 @@
         ]
       }
     },
-    "community": {
-      "title": "Projetos e código-fonte",
-      "projects": "Projetos do Codelume",
-      "closedSource": "Código não publicado",
-      "openSourceDescription": "O código do site do Codelume está no GitHub. Lá você pode consultar o código, relatar problemas ou sugerir melhorias.",
-      "sourceStatus": "Status do código",
-      "sourceAddress": "Repositório",
-      "sourceUnavailable": "Ainda não publicado",
-      "descriptions": {
-        "Codelume": "O aplicativo de papéis de parede Codelume para macOS.",
-        "codelume-backend": "Serviços de conta, biblioteca e arquivos do Codelume.",
-        "codelume-skills": "Habilidades para agentes de programação nos projetos do Codelume.",
-        "codelume-website": "O site oficial do Codelume."
-      },
-      "openSource": "Código aberto"
-    },
     "pricing": {
       "title": "Preços",
       "standard": {
@@ -107,39 +95,8 @@
         "title": "Pro",
         "billing": "Compra única",
         "description": "Baixe qualquer papel de parede do servidor.",
-        "checkoutNote": "O preço final depende da sua região de cobrança."
-      },
-      "support": "A receita do Pro cobre principalmente a manutenção dos servidores e nos ajuda a continuar desenvolvendo o Codelume."
-    }
-  },
-  "workshop": {
-    "badge": "Codelume Studio",
-    "teaser": {
-      "title": "Codelume Studio",
-      "cta": "Baixar Codelume Studio",
-      "details": {
-        "visual": {
-          "label": "Edição visual",
-          "value": "Edite cenas, ajuste propriedades e veja o resultado ao vivo"
-        },
-        "nodes": {
-          "label": "Nós",
-          "value": "Imagens, formas, vídeos, texto e áudio"
-        },
-        "animation": {
-          "label": "Animação",
-          "value": "Movimento, escala, transições e sequências de quadros"
-        },
-        "particles": {
-          "label": "Partículas",
-          "value": "Partículas estáticas e dinâmicas com parâmetros ajustáveis"
-        },
-        "shader": {
-          "label": "Shaders",
-          "value": "Controle preciso por código"
-        }
-      },
-      "versionNote": "Os recursos podem variar conforme a versão."
+        "checkoutNote": "Você pode comprar o Pro no app Codelume. O preço final depende da sua região de cobrança."
+      }
     }
   },
   "footer": {

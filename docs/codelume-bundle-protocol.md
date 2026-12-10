@@ -69,8 +69,7 @@ codelume.bundle/
   "createdAt": "2026-01-01T00:00:00Z",
   "version": "1.0.0",
   "description": "可选",
-  "email": "可选",
-  "tags": ["可选", "标签"]
+  "email": "可选"
 }
 ```
 
@@ -82,7 +81,6 @@ codelume.bundle/
 | `email` | String | 否 | 联系方式 |
 | `type` | String | 是 | `video` 或 `scene2D` |
 | `category` | String | 是 | 分类 |
-| `tags` | [String] | 否 | 标签 |
 | `createdAt` | Date | 是 | 创建时间 |
 | `version` | String | 是 | 资源版本 |
 

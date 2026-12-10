@@ -1,32 +1,4 @@
 {
-  "badge": "Codelume Studio",
-  "teaser": {
-    "title": "Codelume Studio",
-    "cta": "Download Codelume Studio",
-    "details": {
-      "visual": {
-        "label": "Visual editing",
-        "value": "Scene editing / Property tweaks / Live preview"
-      },
-      "nodes": {
-        "label": "Nodes",
-        "value": "Sprite nodes / Shape nodes / Video nodes / Text nodes / Audio nodes"
-      },
-      "animation": {
-        "label": "Animation",
-        "value": "Move / Scale / Fade in-out / Frame sequences"
-      },
-      "particles": {
-        "label": "Particles",
-        "value": "Static particles / Dynamic particles / Parameter tuning"
-      },
-      "shader": {
-        "label": "Shader",
-        "value": "Code-level precise control"
-      }
-    },
-    "versionNote": "Differences may exist across versions"
-  },
   "header": {
     "title": "Codelume Studio",
     "subtitle": "Marketplace & editor preview · 码镜工坊",

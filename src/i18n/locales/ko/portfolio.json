@@ -50,22 +50,6 @@
       ]
     }
   },
-  "community": {
-    "title": "프로젝트 및 소스 공개 현황",
-    "projects": "Codelume 프로젝트",
-    "closedSource": "소스 미공개",
-    "openSourceDescription": "Codelume 웹사이트의 소스 코드는 GitHub에 공개되어 있습니다. 코드를 살펴보고 문제를 제보하거나 개선 사항을 제안할 수 있습니다.",
-    "sourceStatus": "공개 상태",
-    "sourceAddress": "저장소 주소",
-    "sourceUnavailable": "아직 공개되지 않음",
-    "descriptions": {
-      "Codelume": "macOS용 Codelume 배경화면 앱입니다.",
-      "codelume-backend": "계정, 배경화면 라이브러리, 파일 서비스를 제공합니다.",
-      "codelume-skills": "코딩 에이전트용 Codelume 프로젝트 스킬입니다.",
-      "codelume-website": "Codelume 공식 웹사이트입니다."
-    },
-    "openSource": "오픈 소스"
-  },
   "pricing": {
     "title": "요금",
     "standard": {
@@ -77,8 +61,7 @@
       "title": "Pro",
       "billing": "1회 구매",
       "description": "서버에 있는 모든 배경화면을 다운로드할 수 있습니다.",
-      "checkoutNote": "최종 가격은 결제 지역에 따라 달라집니다."
-    },
-    "support": "Pro 구매 수익은 주로 서버 유지에 쓰이며 Codelume의 지속적인 개발에도 도움이 됩니다."
+      "checkoutNote": "Codelume 앱에서 Pro를 구매할 수 있습니다. 최종 가격은 결제 지역에 따라 달라집니다."
+    }
   }
 }

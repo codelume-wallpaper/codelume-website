@@ -3,15 +3,11 @@
     "siteTitle": "Codelume — App de fondos de pantalla para Mac",
     "language": "Idioma",
     "followSystem": "Seguir el sistema",
-    "refundPolicy": "Política de reembolsos",
-    "close": "Cerrar"
+    "refundPolicy": "Política de reembolsos"
   },
   "navigation": {
     "brand": "Codelume",
-    "work": "Codelume",
-    "about": "Fondos y colaboración",
-    "workshop": "Codelume Studio",
-    "help": "Ayuda",
+    "menu": "Menú de navegación",
     "appPreview": "Vista previa",
     "plans": "Planes y precios"
   },
@@ -21,12 +17,20 @@
     "cta": {
       "download": "Descargar Codelume para Mac"
     },
-    "editionNote": "La reproducción local es gratuita. Puedes descargar gratis los fondos de vídeo del día. Para descargar los demás fondos del catálogo necesitas Pro.",
     "video": {
       "unsupported": "Tu navegador no admite vídeos.",
       "select": "Mostrar el fondo {{number}}"
     },
-    "wallpaperSubmissionNote": "Los fondos seleccionados entre los aportes de la comunidad pueden aparecer en nuestra página de inicio."
+    "macPreview": {
+      "label": "Vista previa del fondo de escritorio",
+      "unlock": "Haz clic para desbloquear la pantalla",
+      "unlockHint": "Pulsa el logo de Apple arriba a la izquierda en la vista previa para bloquear.",
+      "lock": "Bloquear pantalla",
+      "desktop": "Escritorio",
+      "catWallpaper": "Gato negro",
+      "menuTitles": ["Archivo", "Edición", "Visualización", "Ventana", "Ayuda"],
+      "dock": "Dock"
+    }
   },
   "portfolio": {
     "systemWallpapers": {
@@ -80,22 +84,6 @@
         ]
       }
     },
-    "community": {
-      "title": "Proyectos y código fuente",
-      "projects": "Proyectos de Codelume",
-      "closedSource": "Código no publicado",
-      "openSourceDescription": "El código del sitio web de Codelume está en GitHub. Allí puedes consultarlo, informar de errores o proponer mejoras.",
-      "sourceStatus": "Estado del código",
-      "sourceAddress": "Repositorio",
-      "sourceUnavailable": "Aún sin publicar",
-      "descriptions": {
-        "Codelume": "La aplicación de fondos de Codelume para macOS.",
-        "codelume-backend": "Servicios de cuenta, biblioteca de fondos y archivos de Codelume.",
-        "codelume-skills": "Habilidades para agentes de programación en los proyectos de Codelume.",
-        "codelume-website": "El sitio web oficial de Codelume."
-      },
-      "openSource": "Código abierto"
-    },
     "pricing": {
       "title": "Precios",
       "standard": {
@@ -107,39 +95,8 @@
         "title": "Pro",
         "billing": "Pago único",
         "description": "Puedes descargar cualquier fondo de pantalla del servidor.",
-        "checkoutNote": "El precio final depende de tu región de facturación."
-      },
-      "support": "Los ingresos de Pro cubren principalmente el mantenimiento de los servidores y nos ayudan a seguir desarrollando Codelume."
-    }
-  },
-  "workshop": {
-    "badge": "Codelume Studio",
-    "teaser": {
-      "title": "Codelume Studio",
-      "cta": "Descargar Codelume Studio",
-      "details": {
-        "visual": {
-          "label": "Edición visual",
-          "value": "Edita escenas, ajusta propiedades y usa la vista previa en directo"
-        },
-        "nodes": {
-          "label": "Nodos",
-          "value": "Imágenes, formas, vídeos, texto y audio"
-        },
-        "animation": {
-          "label": "Animación",
-          "value": "Movimiento, escala, fundidos y secuencias"
-        },
-        "particles": {
-          "label": "Partículas",
-          "value": "Partículas estáticas y dinámicas con parámetros ajustables"
-        },
-        "shader": {
-          "label": "Sombreadores",
-          "value": "Control preciso mediante código"
-        }
-      },
-      "versionNote": "Las funciones pueden variar según la versión."
+        "checkoutNote": "Puedes comprar Pro en la aplicación Codelume. El precio final depende de tu región de facturación."
+      }
     }
   },
   "footer": {

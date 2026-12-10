@@ -50,22 +50,6 @@
       ]
     }
   },
-  "community": {
-    "title": "Projects & source availability",
-    "projects": "Codelume projects",
-    "closedSource": "Source not yet public",
-    "openSourceDescription": "The Codelume website source is available on GitHub. You can review the code, report issues, or suggest improvements there.",
-    "sourceStatus": "Source status",
-    "sourceAddress": "Source repository",
-    "sourceUnavailable": "Not published yet",
-    "descriptions": {
-      "Codelume": "The Codelume wallpaper app for macOS.",
-      "codelume-backend": "Account, wallpaper library, and file services for Codelume.",
-      "codelume-skills": "Codelume project skills for coding agents.",
-      "codelume-website": "The official Codelume website."
-    },
-    "openSource": "Open source"
-  },
   "pricing": {
     "title": "Pricing",
     "standard": {
@@ -77,8 +61,7 @@
       "title": "Pro",
       "billing": "One-time purchase",
       "description": "Download any wallpaper from the server.",
-      "checkoutNote": "Final pricing depends on your billing location."
-    },
-    "support": "Pro purchases mainly cover server upkeep and help us keep developing Codelume."
+      "checkoutNote": "Purchase Pro in the Codelume app. Final pricing depends on your billing location."
+    }
   }
 }

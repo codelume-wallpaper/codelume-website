@@ -21,48 +21,13 @@
   },
   "docs": {
     "app": {
-      "pageTitle": "码镜",
-      "sections": [
-        {
-          "id": "overview",
-          "title": "개요",
-          "content": "码镜은 macOS용 동적 월페이퍼 앱이며 Scene2D·동영상 번들을 지원합니다. 샘플 문구이며 정식 가이드는 추가 예정입니다."
-        },
-        {
-          "id": "install",
-          "title": "설치·업데이트",
-          "content": "공식 웹사이트의 다운로드 페이지에서 최신 DMG와 릴리스 노트를 확인하세요."
-        },
-        {
-          "id": "hub",
-          "title": "Wallpaper Hub",
-          "content": "공식 엄선·게시 작품을 둘러봅니다. 가져오기·전환 절차는 추후 정리합니다. (플레이스홀더)"
-        }
-      ]
+      "pageTitle": "码镜"
     },
     "studio": {
-      "pageTitle": "码镜工坊",
-      "sections": [
-        {
-          "id": "overview",
-          "title": "개요",
-          "content": "씬 편집, 미리보기, .bundle 보내기에 사용합니다. 샘플 문구이며 자세한 튜토리얼은 순차 추가합니다."
-        },
-        {
-          "id": "export",
-          "title": "번들 보내기",
-          "content": "편집 후 보내기로 .bundle을 만들어 码镜에서 불러옵니다. (플레이스홀더)"
-        },
-        {
-          "id": "with-app",
-          "title": "码镜과 함께",
-          "content": "보낸 패키지를 앱에 넣어 사용합니다. 문제가 있으면 이메일로 문의하세요. (플레이스홀더)"
-        }
-      ]
+      "pageTitle": "码镜工坊"
     },
     "wallpaperProtocol": {
-      "pageTitle": "월페이퍼 번들 사양",
-      "sections": []
+      "pageTitle": "월페이퍼 번들 사양"
     }
   }
 }
