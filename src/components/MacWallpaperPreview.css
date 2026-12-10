@@ -1,0 +1,275 @@
+.home-preview-stage {
+  --macbook-aspect: calc(3024 / 1964);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-height: 100dvh;
+  padding: calc(var(--nav-height) + clamp(8px, 1.5dvh, 16px)) clamp(12px, 2vw, 32px) clamp(32px, 5dvh, 52px);
+  gap: clamp(18px, 3dvh, 32px);
+}
+.home-preview-viewport {
+  /* Let the preview shrink after the translated action row takes its space. */
+  container-type: size;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: var(--macbook-aspect);
+}
+.home-preview-viewport > .mac-preview {
+  width: min(100cqw, calc(100cqh * var(--macbook-aspect)));
+}
+.home-preview-actions {
+  display: flex;
+  flex: none;
+  justify-content: center;
+  gap: clamp(8px, 1.5vw, 16px);
+  max-width: 100%;
+}
+.home-preview-actions > a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.mac-preview {
+  container-type: inline-size;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: var(--macbook-aspect);
+  overflow: hidden;
+  --preview-corner: clamp(12px, 1.7vw, 24px);
+  border-radius: var(--preview-corner);
+  background: #253a49;
+  color: white;
+  box-shadow: 0 20px 55px -28px #2a364f99, 0 0 0 1px #26394e30;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  line-height: 1.2;
+  text-align: start;
+}
+
+.mac-preview__wallpaper,
+.mac-preview__wallpaper video,
+.mac-preview__lock,
+.mac-preview__desktop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.mac-preview__wallpaper,
+.mac-preview__wallpaper video { pointer-events: none; object-fit: cover; }
+.mac-preview button:focus-visible { outline: 3px solid #5ab5ff; outline-offset: 2px; }
+
+.mac-preview__lock {
+  color: #fff;
+  background: linear-gradient(180deg, #10192026, transparent 29% 70%, #0f182226);
+  text-align: center;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+.mac-preview__lock-status {
+  position: absolute;
+  inset: max(4px, .82%) max(13px, .9%) auto auto;
+  display: flex;
+  align-items: center;
+  gap: .56cqw;
+  color: rgb(255 255 255 / 91%);
+  font-size: max(6px, .83cqw);
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+.mac-preview__lock-status svg { width: 1.05em; height: 1.05em; }
+.mac-preview__input-source { display: inline-flex; align-items: center; gap: .32cqw; }
+.mac-preview__lock-battery {
+  position: relative;
+  border-radius: .24em;
+  padding: .05em .25em;
+  background: #e7edf1dc;
+  color: #26333e;
+  font-size: .83em;
+  font-variant-numeric: tabular-nums;
+}
+.mac-preview__lock-battery::after {
+  content: "";
+  position: absolute;
+  top: 30%;
+  left: 103%;
+  width: .12em;
+  height: 40%;
+  border-radius: 2px;
+  background: #e7edf1dc;
+}
+.mac-preview__lock-clock { pointer-events: none; }
+.mac-preview__date, .mac-preview__clock-face {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.mac-preview__date {
+  top: 10.75%;
+  transform: translate(-50%, -50%);
+  color: rgb(255 255 255 / 86%);
+  font-size: max(10px, 1.85cqw);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -.025em;
+  white-space: nowrap;
+}
+.mac-preview__clock-face {
+  display: block;
+  top: 13.75%;
+  width: 22.85%;
+  height: 10.18%;
+  overflow: visible;
+}
+.mac-preview__identity {
+  --copy-size-limit: 1.7cqw;
+  font-size: min(var(--copy-size-limit), max(9px, .80cqw));
+  position: absolute;
+  inset: auto auto 5.75% 50%;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  width: 92%;
+  grid-template-columns: minmax(0, 1fr);
+  white-space: nowrap;
+}
+.mac-preview__identity:is(:lang(en), :lang(ja), :lang(ko)) {
+  --copy-size-limit: 2.5cqw;
+}
+.mac-preview__identity:lang(zh) {
+  --copy-size-limit: 3.3cqw;
+}
+.mac-preview__avatar {
+  width: max(18px, 3.175cqw);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 22%;
+  box-shadow: 0 1px 3px #08141d45;
+}
+.mac-preview__unlock-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: max-content;
+  min-width: min(50cqw, max(83px, 10.58cqw));
+  min-height: max(16px, 1.85cqw);
+  margin-top: max(4px, .82cqw);
+  border: 1px solid #ffffff24;
+  border-radius: 999px;
+  padding: .12em .95em;
+  color: #fff;
+  background: rgb(19 25 31 / 68%);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  font-size: inherit;
+  font-weight: 550;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.mac-preview__unlock-button::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: max(100%, 26px);
+  transform: translateY(-50%);
+}
+.mac-preview__unlock-button:hover { background: rgb(19 25 31 / 85%); }
+.mac-preview__unlock-arrow {
+  position: absolute;
+  left: calc(100% + clamp(.38cqw, 3px, 1.5cqw));
+  display: grid;
+  place-items: center;
+  width: clamp(1.74cqw, 14px, 7cqw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: #f4f8fa;
+  background: rgb(24 35 44 / 67%);
+}
+.mac-preview__unlock-arrow svg { width: 80%; height: 80%; }
+.mac-preview__unlock-hint {
+  margin-top: max(3px, .61cqw);
+  color: white;
+  font-weight: 600;
+  line-height: 1.2;
+  text-shadow: 0 1px 2px #07131a, 0 1px 5px #07131ab3;
+}
+
+.mac-preview__desktop {
+  /* The native preview scales from Codelume's 1200 pt home window. */
+  --preview-pt: calc(100cqw / 1200);
+  -webkit-user-select: none;
+  user-select: none;
+  animation: mac-preview-reveal .26s ease-out both;
+}
+@keyframes mac-preview-reveal { from { opacity: 0; } to { opacity: 1; } }
+
+.mac-preview__bar {
+  position: absolute;
+  z-index: 3;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(24 * var(--preview-pt));
+  height: calc(32 * var(--preview-pt));
+  /* Keep the outermost glyphs inside the curved corners of the web frame. */
+  padding-inline: max(calc(12 * var(--preview-pt)), calc(var(--preview-corner) / 2));
+  color: white;
+  font-size: calc(13 * var(--preview-pt));
+  line-height: 1;
+  white-space: nowrap;
+}
+.mac-preview__menu-items, .mac-preview__status, .mac-preview__battery {
+  display: flex;
+  align-items: center;
+}
+.mac-preview__bar :is(.mac-preview__menu-title, .mac-preview__status, .mac-preview__system img) {
+  filter: drop-shadow(0 calc(.5 * var(--preview-pt)) calc(2 * var(--preview-pt)) rgb(0 0 0 / 45%));
+}
+.mac-preview__desktop img { pointer-events: none; }
+.mac-preview__system {
+  display: grid;
+  align-items: center;
+  height: calc(32 * var(--preview-pt));
+  padding-right: calc(16 * var(--preview-pt));
+}
+.mac-preview__system img { width: auto; height: calc(14.5 * var(--preview-pt)); }
+.mac-preview__menu-title { padding-inline: calc(10 * var(--preview-pt)); }
+.mac-preview__app-name { font-weight: 700; }
+.mac-preview__status { gap: calc(15 * var(--preview-pt)); font-variant-numeric: tabular-nums; }
+.mac-preview__status img { width: auto; }
+.mac-preview__search { height: calc(13.75 * var(--preview-pt)); }
+.mac-preview__control-center { height: calc(13.5 * var(--preview-pt)); }
+.mac-preview__wifi { height: calc(12.25 * var(--preview-pt)); }
+.mac-preview__battery { gap: calc(4 * var(--preview-pt)); font-weight: 500; }
+.mac-preview__battery img { height: calc(9 * var(--preview-pt)); }
+.mac-preview__dock {
+  position: absolute;
+  z-index: 2;
+  bottom: calc(8 * var(--preview-pt));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: calc(12.48 * var(--preview-pt));
+  height: calc(68 * var(--preview-pt));
+  padding-inline: calc(14.4 * var(--preview-pt));
+  border-radius: calc(21.76 * var(--preview-pt));
+  background: rgb(25 25 30 / 50%);
+  -webkit-backdrop-filter: blur(calc(30 * var(--preview-pt))) saturate(150%);
+  backdrop-filter: blur(calc(30 * var(--preview-pt))) saturate(150%);
+  box-shadow: inset 0 0 0 calc(.5 * var(--preview-pt)) rgb(255 255 255 / 16%),
+              0 calc(4 * var(--preview-pt)) calc(14 * var(--preview-pt)) rgb(0 0 0 / 30%);
+}
+.mac-preview__dock img {
+  display: block;
+  width: calc(48 * var(--preview-pt));
+  aspect-ratio: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mac-preview__desktop { animation: none; }
+}

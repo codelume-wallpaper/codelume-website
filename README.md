@@ -40,7 +40,7 @@ pnpm build
 
 ### 首页视频
 
-轮播视频来自公开桶 `codelume-storage-public` 的 `website/videos/b80fd1ba3837/`。更换片段时先上传新的 MP4，验证公开链接能播放并支持拖动进度，再更新[轮播组件](src/components/HeroVideoCarousel.tsx)和[对应的封面图](public/images/hero/)。视频文件保存在 R2，封面随网站构建。
+首页的锁屏和桌面共用一段黑猫壁纸视频。更换素材时，更新[桌面预览组件](src/components/MacWallpaperPreview.tsx)中的 MP4 地址和[封面图](public/images/hero/)。视频存放在公开 R2 桶，封面随网站构建。
 
 ### 下载页与更新说明
 
