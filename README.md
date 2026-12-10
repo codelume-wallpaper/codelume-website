@@ -15,7 +15,7 @@ pnpm dev --mode production
 
 - **编辑页面和文案**时，Vite 会热更新，无需支付配置。
 - **验证 Pro 报价**时，将 [.env.example](.env.example) 复制为 `.env.local`，填入正式 Paddle 客户端令牌和 Pro 价格 ID，重启开发服务器。`VITE_PADDLE_PRO_PRICE_ID` 应与后端结账使用的 `PADDLE_PRICE_ID` 一致。验证结账流程需从应用内发起购买。
-- **验证下载列表**时，普通 Vite 服务只提供前端。实际版本数据来自绑定 R2 的 Pages Worker。本地可运行 `pnpm test` 检查版本排序和更新说明，也可查看[线上版本接口](https://codelume.app/api/releases)。
+- **验证下载列表**时，本地 Vite 将版本列表和更新说明请求转发到官网的公开接口，数据来自绑定 R2 的 Pages Worker。本地可运行 `pnpm test` 检查版本排序和更新说明，也可查看[线上版本接口](https://codelume.app/api/releases)。
 
 ## 检查与部署
 
