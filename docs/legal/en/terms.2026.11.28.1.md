@@ -43,4 +43,4 @@ These Terms are governed by the laws of the People’s Republic of China. If a d
 ## 8. Contact us
 
 - Email: [codelume@163.com](mailto:codelume@163.com)
-- Website: [codelume.cn](https://codelume.cn)
+- Website: [codelume.app](https://codelume.app)

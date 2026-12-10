@@ -55,4 +55,4 @@ These Terms are governed by the laws of the People’s Republic of China (exclud
 ## 8. Contact us
 
 - Email: **codelume@163.com**
-- Website: https://codelume.cn
+- Website: https://codelume.app

@@ -65,4 +65,4 @@ We may update these guidelines and publish a new version. If you continue submit
 ## 9. Contact us
 
 - Email: **codelume@163.com**
-- Website: https://codelume.cn
+- Website: https://codelume.app

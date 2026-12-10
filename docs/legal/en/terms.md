@@ -4,7 +4,7 @@
 **Effective date: May 18, 2026**  
 **Operator: Beijing Xingjieli Technology Co., Ltd.** (“we”, “us”, or “our”)
 
-Welcome to Codelume and related services. By using the Codelume macOS app, visiting codelume.cn, or using online features tied to your account, you confirm that you have read and agree to these Terms.
+Welcome to Codelume and related services. By using the Codelume macOS app, visiting codelume.app, or using online features tied to your account, you confirm that you have read and agree to these Terms.
 
 ## 1. Service description
 
@@ -57,4 +57,4 @@ These Terms are governed by the laws of the People’s Republic of China (exclud
 ## 8. Contact us
 
 - Email: **codelume@163.com**
-- Website: https://codelume.cn
+- Website: https://codelume.app

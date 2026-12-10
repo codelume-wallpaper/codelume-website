@@ -62,7 +62,7 @@ const markdownComponents: Components = {
       )
     }
     return (
-      <a href={href?.replace(/^https:\/\/codelume\.cn(?=[/?#]|$)/, 'https://codelume.app')} className="text-accent-purple hover:underline" target="_blank" rel="noreferrer" {...rest}>
+      <a href={href} className="text-accent-purple hover:underline" target="_blank" rel="noreferrer" {...rest}>
         {children}
       </a>
     )

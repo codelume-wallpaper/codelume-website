@@ -58,7 +58,7 @@ Codelume is intended primarily for adults. Minors should read this policy and us
 
 ## 7. Cookies and similar technologies
 
-Our website (codelume.cn) may use browser local storage or similar technologies to remember language preferences and maintain sessions. You can manage cookies through your browser settings.
+Our website (codelume.app) may use browser local storage or similar technologies to remember language preferences and maintain sessions. You can manage cookies through your browser settings.
 
 ## 8. Policy updates
 
@@ -67,4 +67,4 @@ We keep versioned copies on our website. When we require fresh consent, the app 
 ## 9. Contact us
 
 - Email: **codelume@163.com**
-- Website: https://codelume.cn
+- Website: https://codelume.app

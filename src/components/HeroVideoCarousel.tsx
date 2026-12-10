@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const clips = ['fluffy-black-cat', 'futuristic-motorcycle', 'lotus-pond'].map((name) => ({
-  source: `https://storage.codelume.cn/website/videos/b80fd1ba3837/${name}.mp4`,
+  source: `https://storage.codelume.app/website/videos/b80fd1ba3837/${name}.mp4`,
   poster: `/images/hero/${name}.webp`,
 }))
 const loadTimeout = 8000

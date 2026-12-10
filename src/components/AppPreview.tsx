@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { WallpaperDemoVideo } from './WallpaperDemoVideo'
 import poster from '../assets/codelume-app-preview-poster.webp'
 
-const recording = 'https://storage.codelume.cn/website/videos/b80fd1ba3837/codelume-app-preview.mp4'
+const recording = 'https://storage.codelume.app/website/videos/b80fd1ba3837/codelume-app-preview.mp4'
 
 export function AppPreview() {
   const { t } = useTranslation('navigation')
