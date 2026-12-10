@@ -43,4 +43,4 @@
 ## 8. 联系我们
 
 - 邮箱：[codelume@163.com](mailto:codelume@163.com)
-- 官网：[codelume.cn](https://codelume.cn)
+- 官网：[codelume.app](https://codelume.app)

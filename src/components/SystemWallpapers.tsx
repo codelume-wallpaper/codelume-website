@@ -8,11 +8,11 @@ import videoPoster from '../assets/system-wallpapers/video-wallpaper-poster.webp
 import scenePoster from '../assets/system-wallpapers/scene-wallpaper-poster.webp'
 import webPoster from '../assets/system-wallpapers/web-wallpaper.webp'
 
-const videoPreview = 'https://storage.codelume.cn/website/videos/b80fd1ba3837/video-wallpaper.mp4'
+const videoPreview = 'https://storage.codelume.app/website/videos/b80fd1ba3837/video-wallpaper.mp4'
 
-const scenePreview = 'https://storage.codelume.cn/website/videos/b80fd1ba3837/scene-wallpaper.mp4'
+const scenePreview = 'https://storage.codelume.app/website/videos/b80fd1ba3837/scene-wallpaper.mp4'
 
-const webPreview = 'https://storage.codelume.cn/website/videos/b80fd1ba3837/web-wallpaper.mp4'
+const webPreview = 'https://storage.codelume.app/website/videos/b80fd1ba3837/web-wallpaper.mp4'
 
 const wallpaperTypes = [
   { id: 'still', preview: stillPreview },

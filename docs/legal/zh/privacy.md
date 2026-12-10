@@ -65,7 +65,7 @@
 
 ## 7. Cookie 与类似技术
 
-官网（codelume.cn）可能使用浏览器本地存储或类似技术以记住语言偏好、维持会话。您可通过浏览器设置管理 Cookie。
+官网（codelume.app）可能使用浏览器本地存储或类似技术以记住语言偏好、维持会话。您可通过浏览器设置管理 Cookie。
 
 ## 8. 政策更新
 
@@ -74,4 +74,4 @@
 ## 9. 联系我们
 
 - 邮箱：**codelume@163.com**
-- 官网：https://codelume.cn
+- 官网：https://codelume.app

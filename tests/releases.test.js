@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import worker from '../public/_worker.js'
 
 const object = (key, size = 1024) => ({ key, size, uploaded: new Date('2026-11-25T12:00:00Z') })
-const request = (query = '') => new Request(`https://codelume.cn/api/releases${query}`)
+const request = (query = '') => new Request(`https://codelume.app/api/releases${query}`)
 
 test('finds stable installers across pages and orders versions numerically, ignoring draft files', async () => {
   const calls = []
@@ -21,7 +21,7 @@ test('finds stable installers across pages and orders versions numerically, igno
   assert.equal(response.status, 200)
   const { releases } = await response.json()
   assert.deepEqual(releases.map((r) => r.version), ['6.10.0', '6.9.0', '6.1.10', '6.1.9'])
-  assert.equal(releases[0].url, 'https://storage.codelume.cn/releases/Codelume-6.10.0.dmg')
+  assert.equal(releases[0].url, 'https://storage.codelume.app/releases/Codelume-6.10.0.dmg')
   assert.equal(releases[0].hasNotes, true)
   assert.equal(releases[1].hasNotes, false)
   assert.equal(calls[1].cursor, 'next')
@@ -67,37 +67,8 @@ test('returns a retryable response without exposing storage errors', async () =>
   } finally { console.error = original }
 })
 
-test('redirects public pages to the primary domain with their full path and query', async () => {
-  for (const host of ['codelume.cn', 'www.codelume.app']) {
-    for (const path of ['/', '/download?lang=zh', '/help/wallpaperProtocol?tab=a%20b', '/workshop/']) {
-      for (const method of ['GET', 'HEAD']) {
-        const response = await worker.fetch(new Request('https://' + host + path, { method }), {})
-        assert.equal(response.status, 301)
-        assert.equal(response.headers.get('location'), 'https://codelume.app' + path)
-      }
-    }
-  }
-})
-
-test('keeps checkout, legal documents, assets and non-navigation requests on their origin', async () => {
-  const env = { ASSETS: { fetch: (req) => new Response(req.url) } }
-  for (const path of ['/checkout?_ptxn=test', '/legal/terms/2026.11.28.1', '/assets/app.js', '/helpdesk']) {
-    const req = new Request('https://codelume.cn' + path)
-    assert.equal(await (await worker.fetch(req, env)).text(), req.url)
-  }
-  const post = new Request('https://codelume.cn/download', { method: 'POST' })
-  assert.equal(await (await worker.fetch(post, env)).text(), post.url)
-})
-
-test('Pages invokes the Worker for public navigation and the release catalog', () => {
+test('Pages sends only the release catalog to the Worker', () => {
   const routes = JSON.parse(readFileSync(new URL('../public/_routes.json', import.meta.url), 'utf8'))
-  const matches = (rule, path) => rule.endsWith('*') ? path.startsWith(rule.slice(0, -1)) : path === rule
-  const invokesWorker = (path) => routes.include.some(rule => matches(rule, path)) &&
-    !routes.exclude.some(rule => matches(rule, path))
-  for (const path of ['/', '/api/releases', '/download', '/download/', '/help', '/help/wallpaperProtocol', '/workshop', '/workshop/']) {
-    assert.equal(invokesWorker(path), true, path)
-  }
-  for (const path of ['/checkout', '/legal/terms', '/assets/site.js']) {
-    assert.equal(invokesWorker(path), false, path)
-  }
+  assert.deepEqual(routes.include, ['/api/releases'])
+  assert.deepEqual(routes.exclude, [])
 })

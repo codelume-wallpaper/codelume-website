@@ -1,4 +1,4 @@
-const STORAGE = 'https://storage.codelume.cn'
+const STORAGE = 'https://storage.codelume.app'
 const VERSION = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/
 const INSTALLER = /^releases\/Codelume-((?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*))\.dmg$/
 const headers = { 'Cache-Control': 'public, max-age=60, s-maxage=60', 'X-Content-Type-Options': 'nosniff' }
@@ -28,12 +28,6 @@ async function releases(bucket) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url)
-    const redirectHost = url.hostname === 'codelume.cn' || url.hostname === 'www.codelume.app'
-    const publicPage = url.pathname === '/' || /^\/(download|workshop|help)(?:\/|$)/.test(url.pathname)
-    if (redirectHost && publicPage && ['GET', 'HEAD'].includes(request.method)) {
-      url.hostname = 'codelume.app'
-      return Response.redirect(url.toString(), 301)
-    }
     if (url.pathname !== '/api/releases') return env.ASSETS.fetch(request)
     if (!['GET', 'HEAD'].includes(request.method)) return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD' } })
     try {

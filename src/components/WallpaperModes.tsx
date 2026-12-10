@@ -4,8 +4,8 @@ import { AppleLogo } from './AppleLogo'
 import { WallpaperDemoVideo } from './WallpaperDemoVideo'
 
 import poster from '../assets/system-wallpapers/screensaver-poster.webp'
-const nativeDemo = 'https://storage.codelume.cn/website/videos/b80fd1ba3837/screensaver-transition.mp4'
-const codelumeDemo = 'https://storage.codelume.cn/website/videos/b80fd1ba3837/screensaver-continuous.mp4'
+const nativeDemo = 'https://storage.codelume.app/website/videos/b80fd1ba3837/screensaver-transition.mp4'
+const codelumeDemo = 'https://storage.codelume.app/website/videos/b80fd1ba3837/screensaver-continuous.mp4'
 
 const modes = [
   { id: 'native', demo: nativeDemo },
