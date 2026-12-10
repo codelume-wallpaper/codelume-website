@@ -50,22 +50,6 @@
       ]
     }
   },
-  "community": {
-    "title": "项目与开源状态",
-    "projects": "码镜项目",
-    "closedSource": "暂未开源",
-    "openSourceDescription": "码镜官网源码已在 GitHub 公开，欢迎查看代码、反馈问题或提出改进建议。",
-    "sourceStatus": "开源状态",
-    "sourceAddress": "开源地址",
-    "sourceUnavailable": "暂未公开",
-    "descriptions": {
-      "Codelume": "码镜 macOS 壁纸应用。",
-      "codelume-backend": "为码镜提供账号、壁纸库和文件服务。",
-      "codelume-skills": "供开发代理使用的码镜项目技能。",
-      "codelume-website": "码镜官方网站。"
-    },
-    "openSource": "已开源"
-  },
   "pricing": {
     "title": "定价",
     "standard": {
@@ -77,8 +61,7 @@
       "title": "Pro",
       "billing": "一次性买断",
       "description": "可下载服务器上的全部壁纸。",
-      "checkoutNote": "最终价格以结账时所在地区为准。"
-    },
-    "support": "购买 Pro 的收入主要用于维护后端服务器，也支持我们持续开发码镜。"
+      "checkoutNote": "请在码镜 App 内购买 Pro。最终价格以结账时所在地区为准。"
+    }
   }
 }

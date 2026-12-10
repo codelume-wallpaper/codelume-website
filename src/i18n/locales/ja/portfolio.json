@@ -50,22 +50,6 @@
       ]
     }
   },
-  "community": {
-    "title": "プロジェクトとソース公開状況",
-    "projects": "Codelumeのプロジェクト",
-    "closedSource": "ソース未公開",
-    "openSourceDescription": "Codelume 公式サイトのソースコードは GitHub で公開しています。コードの閲覧、不具合の報告、改善の提案ができます。",
-    "sourceStatus": "公開状況",
-    "sourceAddress": "リポジトリ",
-    "sourceUnavailable": "未公開",
-    "descriptions": {
-      "Codelume": "macOS向けの壁紙アプリ。",
-      "codelume-backend": "アカウント、壁紙ライブラリ、ファイルを扱うサービス。",
-      "codelume-skills": "開発エージェント向けのCodelumeプロジェクト用スキル。",
-      "codelume-website": "Codelumeの公式サイト。"
-    },
-    "openSource": "オープンソース"
-  },
   "pricing": {
     "title": "料金",
     "standard": {
@@ -77,8 +61,7 @@
       "title": "Pro",
       "billing": "買い切り",
       "description": "サーバー上のすべての壁紙をダウンロードできます。",
-      "checkoutNote": "最終価格はお支払い先の地域によって決まります。"
-    },
-    "support": "Pro の売上は主にサーバーの維持に充てられ、Codelume の継続的な開発も支えています。"
+      "checkoutNote": "Pro は Codelume アプリ内で購入できます。最終価格はお支払い先の地域によって決まります。"
+    }
   }
 }

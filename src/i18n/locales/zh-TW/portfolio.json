@@ -50,22 +50,6 @@
       ]
     }
   },
-  "community": {
-    "title": "專案與開源狀態",
-    "projects": "碼鏡專案",
-    "closedSource": "暫未開源",
-    "openSourceDescription": "碼鏡官網原始碼已在 GitHub 公開，歡迎查看程式碼、回報問題或提出改進建議。",
-    "sourceStatus": "開源狀態",
-    "sourceAddress": "開源網址",
-    "sourceUnavailable": "暫未公開",
-    "descriptions": {
-      "Codelume": "碼鏡 macOS 壁紙應用程式。",
-      "codelume-backend": "為碼鏡提供帳號、壁紙庫和檔案服務。",
-      "codelume-skills": "供開發代理使用的碼鏡專案技能。",
-      "codelume-website": "碼鏡官方網站。"
-    },
-    "openSource": "已開源"
-  },
   "pricing": {
     "title": "定價",
     "standard": {
@@ -77,8 +61,7 @@
       "title": "Pro",
       "billing": "一次買斷",
       "description": "可下載伺服器上的所有桌布。",
-      "checkoutNote": "最終價格依結帳時的所在地區而定。"
-    },
-    "support": "購買 Pro 的收入主要用於維護後端伺服器，也支持我們持續開發碼鏡。"
+      "checkoutNote": "請在碼鏡 App 內購買 Pro。最終價格依結帳時的所在地區而定。"
+    }
   }
 }

@@ -7,6 +7,7 @@
   },
   "navigation": {
     "brand": "Codelume",
+    "menu": "Navigationsmenü",
     "appPreview": "App-Vorschau",
     "plans": "Versionen und Preise"
   },
@@ -16,12 +17,20 @@
     "cta": {
       "download": "Codelume für Mac laden"
     },
-    "editionNote": "Die lokale Wiedergabe ist kostenlos. Die tägliche Auswahl an Videohintergründen kannst du gratis herunterladen. Für andere Downloads aus dem Katalog brauchst du Pro.",
     "video": {
       "unsupported": "Dein Browser unterstützt keine Videos.",
       "select": "Wallpaper {{number}} anzeigen"
     },
-    "wallpaperSubmissionNote": "Ausgewählte Wallpaper aus der Community können auf unserer Startseite gezeigt werden."
+    "macPreview": {
+      "label": "Vorschau des Schreibtischhintergrunds",
+      "unlock": "Zum Entsperren des Bildschirms klicken",
+      "unlockHint": "Zum Sperren oben links in der Vorschau auf das Apple-Logo klicken.",
+      "lock": "Bildschirm sperren",
+      "desktop": "Schreibtisch",
+      "catWallpaper": "Schwarze Katze",
+      "menuTitles": ["Ablage", "Bearbeiten", "Darstellung", "Fenster", "Hilfe"],
+      "dock": "Dock"
+    }
   },
   "portfolio": {
     "systemWallpapers": {
@@ -75,22 +84,6 @@
         ]
       }
     },
-    "community": {
-      "title": "Projekte und Quellcode",
-      "projects": "Codelume-Projekte",
-      "closedSource": "Quellcode unveröffentlicht",
-      "openSourceDescription": "Der Quellcode der Codelume-Website ist auf GitHub verfügbar. Dort kannst du den Code einsehen, Probleme melden und Verbesserungen vorschlagen.",
-      "sourceStatus": "Quellcode-Status",
-      "sourceAddress": "Quellcode-Repository",
-      "sourceUnavailable": "Noch nicht veröffentlicht",
-      "descriptions": {
-        "Codelume": "Die Codelume-Wallpaper-App für macOS.",
-        "codelume-backend": "Konto-, Wallpaper-Bibliotheks- und Dateidienste für Codelume.",
-        "codelume-skills": "Skills für Coding-Agenten in Codelume-Projekten.",
-        "codelume-website": "Die offizielle Codelume-Website."
-      },
-      "openSource": "Quelloffen"
-    },
     "pricing": {
       "title": "Preise",
       "standard": {
@@ -102,9 +95,8 @@
         "title": "Pro",
         "billing": "Einmalkauf",
         "description": "Lade jedes Hintergrundbild vom Server herunter.",
-        "checkoutNote": "Der endgültige Preis richtet sich nach deiner Rechnungsadresse."
-      },
-      "support": "Die Einnahmen aus Pro finanzieren vor allem den Serverbetrieb und unterstützen die Weiterentwicklung von Codelume."
+        "checkoutNote": "Du kannst Pro direkt in der Codelume-App kaufen. Der endgültige Preis richtet sich nach deiner Rechnungsadresse."
+      }
     }
   },
   "footer": {
